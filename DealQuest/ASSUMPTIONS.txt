@@ -1,0 +1,9 @@
+Assessment assumptions:
+- Sale is strictly salePrice < normalPrice.
+- Current price equals salePrice when discounted, otherwise normalPrice.
+- Discount percentages are rounded to nearest whole percent.
+- Search is case-insensitive substring matching.
+- Empty search returns all games.
+- All provided prices are South African Rand.
+- Card artwork is abstract CSS decoration, not official game cover art.
+- Fixed provided data is used; CheapShark API is an optional stretch goal and was not integrated.
